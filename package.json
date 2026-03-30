@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node dist/index.mjs"
+    "start": "node index.mjs"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
