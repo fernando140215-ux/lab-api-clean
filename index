@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bitácora</title>
+  <link rel="icon" type="image/png" href="https://i.imgur.com/XKQffCV.png">
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #fff; }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbx0PcT5JSMCXHmE30zOrNOEnG8geOlnIlLzYjCwm_ElRNWnfyllrlvCz-qtgDEJtsq6dQ/exec"
+    allow="microphone; clipboard-read; clipboard-write; fullscreen"
+    allowfullscreen>
+  </iframe>
+</body>
+</html>
